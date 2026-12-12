@@ -8,7 +8,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/duckmartians/Proxy-Switch/releases/latest/download/proxy-switch.zip"><img alt="Download" src="https://img.shields.io/badge/Download-Chrome%20%2F%20Edge-4285F4?style=for-the-badge&logo=googlechrome&logoColor=white"></a>
+  <a href="https://chromewebstore.google.com/detail/proxy-switch/nhliapnoaphokpgdbnlkkmjjehcinjag"><img alt="Add to Chrome" src="https://img.shields.io/badge/Add%20to-Chrome%20%2F%20Edge-4285F4?style=for-the-badge&logo=googlechrome&logoColor=white"></a>
 </p>
 
 <p align="center">
@@ -24,10 +24,7 @@
 
 ## Install
 
-1. Download **[proxy-switch.zip](https://github.com/duckmartians/Proxy-Switch/releases/latest/download/proxy-switch.zip)** and unzip it. You get a folder that contains `manifest.json`.
-2. Open `chrome://extensions` (Edge: `edge://extensions`) and turn on **Developer mode** (top-right switch).
-3. Click **Load unpacked** and pick the unzipped folder.
-4. Pin the extension from the puzzle-piece menu so its icon is always visible.
+[**Add to Chrome**](https://chromewebstore.google.com/detail/proxy-switch/nhliapnoaphokpgdbnlkkmjjehcinjag) from the Chrome Web Store (works in Chrome and Edge). The link goes live once the listing is approved.
 
 Each Chrome profile keeps its own proxy. Install it in every profile you want to use, and set a proxy per profile.
 

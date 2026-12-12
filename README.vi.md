@@ -8,7 +8,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/duckmartians/Proxy-Switch/releases/latest/download/proxy-switch.zip"><img alt="Tải về" src="https://img.shields.io/badge/T%E1%BA%A3i%20v%E1%BB%81-Chrome%20%2F%20Edge-4285F4?style=for-the-badge&logo=googlechrome&logoColor=white"></a>
+  <a href="https://chromewebstore.google.com/detail/proxy-switch/nhliapnoaphokpgdbnlkkmjjehcinjag"><img alt="Thêm vào Chrome" src="https://img.shields.io/badge/Th%C3%AAm%20v%C3%A0o-Chrome%20%2F%20Edge-4285F4?style=for-the-badge&logo=googlechrome&logoColor=white"></a>
 </p>
 
 <p align="center">
@@ -24,10 +24,7 @@
 
 ## Cài đặt
 
-1. Tải **[proxy-switch.zip](https://github.com/duckmartians/Proxy-Switch/releases/latest/download/proxy-switch.zip)** rồi giải nén. Bạn sẽ có một thư mục chứa `manifest.json`.
-2. Mở `chrome://extensions` (Edge: `edge://extensions`) và bật **Developer mode** (công tắc góc trên bên phải).
-3. Bấm **Load unpacked** và chọn thư mục vừa giải nén.
-4. Ghim extension từ menu hình mảnh ghép để luôn thấy biểu tượng.
+[**Thêm vào Chrome**](https://chromewebstore.google.com/detail/proxy-switch/nhliapnoaphokpgdbnlkkmjjehcinjag) từ Chrome Web Store (chạy trên Chrome và Edge). Link sẽ hiện khi listing được duyệt.
 
 Mỗi hồ sơ Chrome giữ proxy riêng. Hãy cài vào từng hồ sơ muốn dùng, và đặt proxy cho từng hồ sơ.
 
