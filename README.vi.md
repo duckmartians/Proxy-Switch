@@ -18,7 +18,7 @@
   <a href="https://t.me/+eXFkN4vi1Tg3Zjg9">Telegram</a>
 </p>
 
-<p align="center"><img src="docs/screenshots/main.vi.webp" alt="Popup Proxy Switch" width="380"></p>
+<p align="center"><img src="docs/screenshots/vi/cover.webp" alt="Popup Proxy Switch" width="900"></p>
 
 ---
 
@@ -35,8 +35,8 @@ Mỗi hồ sơ Chrome giữ proxy riêng. Hãy cài vào từng hồ sơ muốn 
 - Bấm vào một proxy để chọn làm proxy đang dùng, bấm bút chì để sửa, hoặc **Thêm proxy** để thêm.
 
 <p align="center">
-  <img src="docs/screenshots/dark.webp" alt="Giao diện tối" width="300">
-  <img src="docs/screenshots/languages.webp" alt="Ngôn ngữ" width="300">
+  <img src="docs/screenshots/vi/main.webp" alt="Một công tắc cho cả hồ sơ" width="48%">
+  <img src="docs/screenshots/vi/themes.webp" alt="Giao diện tối, mười ngôn ngữ" width="48%">
 </p>
 
 ## Tính năng

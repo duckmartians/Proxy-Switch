@@ -18,7 +18,7 @@
   <a href="https://t.me/+eXFkN4vi1Tg3Zjg9">Telegram</a>
 </p>
 
-<p align="center"><img src="docs/screenshots/main.webp" alt="Proxy Switch popup" width="380"></p>
+<p align="center"><img src="docs/screenshots/en/cover.webp" alt="Proxy Switch popup" width="900"></p>
 
 ---
 
@@ -35,8 +35,8 @@ Each Chrome profile keeps its own proxy. Install it in every profile you want to
 - Click a proxy to make it active, the pencil to edit it, or **Add proxy** to add one.
 
 <p align="center">
-  <img src="docs/screenshots/dark.webp" alt="Dark theme" width="300">
-  <img src="docs/screenshots/languages.webp" alt="Languages" width="300">
+  <img src="docs/screenshots/en/main.webp" alt="One switch for the whole profile" width="48%">
+  <img src="docs/screenshots/en/themes.webp" alt="Dark theme, ten languages" width="48%">
 </p>
 
 ## Features
