@@ -24,7 +24,7 @@ Free Chrome extension that routes your whole Chrome profile through a proxy with
 
 ### Install
 
-[**Add to Chrome**](https://chromewebstore.google.com/detail/proxy-switch/nhliapnoaphokpgdbnlkkmjjehcinjag) from the Chrome Web Store (works in Chrome and Edge). The link goes live once the listing is approved.
+[**Add to Chrome**](https://chromewebstore.google.com/detail/proxy-switch/nhliapnoaphokpgdbnlkkmjjehcinjag) from the Chrome Web Store (works in Chrome and Edge).
 
 Each Chrome profile keeps its own proxy. Install it in every profile you want to use, and set a proxy per profile.
 

@@ -24,7 +24,7 @@ Tiện ích Chrome miễn phí cho cả hồ sơ Chrome đi qua proxy chỉ vớ
 
 ### Cài đặt
 
-[**Thêm vào Chrome**](https://chromewebstore.google.com/detail/proxy-switch/nhliapnoaphokpgdbnlkkmjjehcinjag) từ Chrome Web Store (chạy trên Chrome và Edge). Link sẽ hiện khi listing được duyệt.
+[**Thêm vào Chrome**](https://chromewebstore.google.com/detail/proxy-switch/nhliapnoaphokpgdbnlkkmjjehcinjag) từ Chrome Web Store (chạy trên Chrome và Edge).
 
 Mỗi hồ sơ Chrome giữ proxy riêng. Hãy cài vào từng hồ sơ muốn dùng, và đặt proxy cho từng hồ sơ.
 
